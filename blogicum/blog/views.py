@@ -4,7 +4,6 @@ from django.utils import timezone
 # Create your views here.
 
 
-
 # def index(request):
 #     template = 'blog/index.html'
 #     now = timezone.now()
@@ -44,7 +43,7 @@ from django.utils import timezone
 #                 pub_date__lte=now,
 #                 category=category
 #                 )
-    
+
 #     context = {'post_list': post_list,
 #                'category': category}
 #     # context['category_slug'] = category_slug
